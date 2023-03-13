@@ -13,6 +13,13 @@ On macOS you might find that Alacritty causes popups asking for directory permis
 
 Note: In step 6 you must reference the `Name` you gave your certificate as the argument to `-fs`. ie. if you named your certificate "BartSimpson" your command would be `sudo codesign -fs BartSimpson /Applications/Alacritty.app`.
 
+## Removing the apple.quarantine attribute
+
+You may need to also remove the apple.quarantine attribute to prevent MacOS prompting you about malicious software:
+
+```
+xattr -d com.apple.quarantine /Applications/Alacritty.app
+```
 
 ## Workaround if code signing is not working
 
