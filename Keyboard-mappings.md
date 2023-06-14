@@ -33,7 +33,7 @@
 
 ## Syntax documentation
 
-While this includes some helpful examples and tips for changing keyboard mappings in Alacritty, the full syntax is documented in [the default configuration file](https://github.com/alacritty/alacritty/blob/master/alacritty.yml).
+While this includes some helpful examples and tips for changing keyboard mappings in Alacritty, the full syntax is documented in [the configuration manpage](https://github.com/alacritty/alacritty/blob/master/extra/man/alacritty.5.scd).
 
 ## How to create a mapping
 
@@ -76,8 +76,6 @@ The scancode is also printed in the output of `--print-events` and can be used d
 ## General Quality of Life Improvements
 ### MacOS
 ```yml
-  - { key: Comma,     mods: Command,      command:
-      {program: "sh", args: ["-c","open ~/.config/alacritty/alacritty.yml"]}     }
   - { key: N,         mods: Command,      action: SpawnNewInstance       }
   - { key: Space,     mods: Alt,          chars: " "                     }
   - { key: Back, mods: Super, chars: "\x15" } # delete word/line
